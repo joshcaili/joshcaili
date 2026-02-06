@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## Hi there I'm Josh 👋
+- I'm currently working on a YouTube NoteTaker Extension that opens up directly in the YouTube player
+- I'm currently learning React Redux and TypeScript
 <!--
 **joshcaili/JoshCaili** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
